@@ -1,0 +1,6 @@
+{
+  "setup": "git submodule update --init --recursive && npm install && npm install --no-save caniuse-lite@latest",
+  "copy": [".sequoia-state.json", ".claude/settings.local.json", "resources"],
+  "ports": 1,
+  "buildFiles": ["public"]
+}
