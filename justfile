@@ -8,7 +8,7 @@ alias s := serve
 
 # run local server
 serve:
-	hugo serve -D -F --bind 0.0.0.0 -b http://${HOSTNAME:-$(hostname)}
+	hugo serve -D -F --bind 0.0.0.0 --port ${SESH_SESSION_PORT:-1313} -b http://${HOSTNAME:-$(hostname)}
 
 # create a new post
 post +TITLE:
